@@ -11,4 +11,4 @@ Each folder has its own README with data preparation, metrics, findings and reco
 - Beginner: sales grew about 90% from 2011 to 2014; discounts above 20% turn orders loss-making.
 - Intermediate: only 3.0% of customers order twice; late deliveries cut review scores from 4.30 to 2.57.
 
-Advanced level (Power BI HR attrition dashboard): in progress.
+
